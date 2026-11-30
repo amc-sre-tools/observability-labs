@@ -1,0 +1,15 @@
+# Entornos y caches de Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Secretos: nunca se versionan
+.env
+*.env
+!.env.example
